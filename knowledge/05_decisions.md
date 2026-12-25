@@ -57,7 +57,7 @@ Requirement: projects will be added, replaced and removed over time, so this mus
 - To remove a project, set its status to `archived`. The card disappears and its URL keeps working.
 - This repo is public, so unfinished drafts stay in `private/` (git-ignored) until they are ready to publish.
 
-## D7. Visual direction. Status: Proposed
+## D7. Visual direction. Status: Decided by the user (2026-12-25): option A, lacquer red ground
 Weights as in D1. Scores are **Assumption** (set by Claude).
 
 | Option | Clarity | Impress | A11y/Perf | Cost | Weighted |
@@ -69,3 +69,6 @@ Weights as in D1. Scores are **Assumption** (set by Claude).
 - Recommendation: **A**. Signature move: every real observation behind the work is one eggshell fragment. Fragments scatter, group by study, then form one line.
 - Sensitivity: A stays first for any "Impress" weight from 10% to 60%.
 - Charts never use red, because red means a falling price on Vietnamese stock boards.
+- Structure confirmed the same day: one Home page plus sub-pages, with empty frames until real photos arrive.
+- The peak was extended: the line of shards goes on to tile the word "evidence". Awaiting the user's review.
+- The first build stays in `private/` until the user approves publishing.
