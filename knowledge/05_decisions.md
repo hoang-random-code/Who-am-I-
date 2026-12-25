@@ -49,3 +49,23 @@ GitHub Pages from this repo (free, static, versioned). Alternatives: Vercel/Netl
 ## D5. Privacy. Status: Proposed (applied as a precaution)
 This repository is public. Raw CV files, notes and story drafts live in `private/` (git-ignored) and are never committed.
 Only copy the user has approved for publication goes into the site. Course materials and licensed raw market data are never published.
+
+## D6. Adding, replacing and removing projects. Status: Requested by the user (2026-12-25); mechanism Proposed
+Requirement: projects will be added, replaced and removed over time, so this must be easy.
+- One content file per project: title, question, result, role, methods, stage (Research / Test / Explain), status, priority, links, observation count.
+- A small build step generates static HTML from those files: Home cards (top four by priority), the detail page, the "All work" page and the observation count.
+- To remove a project, set its status to `archived`. The card disappears and its URL keeps working.
+- This repo is public, so unfinished drafts stay in `private/` (git-ignored) until they are ready to publish.
+
+## D7. Visual direction. Status: Proposed
+Weights as in D1. Scores are **Assumption** (set by Claude).
+
+| Option | Clarity | Impress | A11y/Perf | Cost | Weighted |
+|---|---|---|---|---|---|
+| A. Lacquer editorial: long-read pages, one signature scroll moment | 9 | 8 | 9 | 7 | **8.35** |
+| B. Gallery of project objects | 7 | 7 | 7 | 8 | **7.20** |
+| C. Full cinematic scroll film | 5 | 9 | 5 | 4 | **5.80** |
+
+- Recommendation: **A**. Signature move: every real observation behind the work is one eggshell fragment. Fragments scatter, group by study, then form one line.
+- Sensitivity: A stays first for any "Impress" weight from 10% to 60%.
+- Charts never use red, because red means a falling price on Vietnamese stock boards.
