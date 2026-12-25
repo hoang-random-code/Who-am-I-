@@ -11,6 +11,7 @@ visually impressive enough to attract recruiters AND collaborators (balanced aud
 - D2 Architecture: one landing page with two audience paths + deep-linkable case-study pages. **Proposed**
 - D3 Assets: user's real artifacts + code-drawn visuals; no kie.ai generation by default. **Proposed**
 - D4 Hosting: GitHub Pages from this repo. **Proposed (low stakes)**
+- D5 Privacy: repo is public; raw CV and drafts stay in git-ignored `private/`. **Proposed (applied)**
 
 ## File map
 - `01_research_brief.md`: findings, design rules derived from them, conflicts, sources with read level

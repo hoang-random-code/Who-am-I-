@@ -45,3 +45,7 @@ GitHub Pages from this repo (free, static, versioned). Alternatives: Vercel/Netl
    take, how a collaboration runs (steps), what you need from the partner
 6. About: short story, principles, CV download (PDF) for recruiters
 7. Contact: e-mail + calendar link + LinkedIn/GitHub. No form that collects more than needed.
+
+## D5. Privacy. Status: Proposed (applied as a precaution)
+This repository is public. Raw CV files, notes and story drafts live in `private/` (git-ignored) and are never committed.
+Only copy the user has approved for publication goes into the site. Course materials and licensed raw market data are never published.

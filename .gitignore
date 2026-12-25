@@ -1,0 +1,6 @@
+# This repo is PUBLIC. Raw CV, drafts and vault notes stay out of git.
+private/
+*.docx
+.env
+node_modules/
+scrollcraft/
