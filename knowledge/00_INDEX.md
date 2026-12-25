@@ -1,5 +1,5 @@
 # 00_INDEX: Who-am-I showcase site
-Last verified: 2026-11-24 · Research depth: Quick (15 sources identified, 14 opened)
+Last verified: 2026-11-24 · Research depth: Quick (15 sources: 13 pages opened, of which S11 is a summary page only; S5 and S6 are Crossref metadata plus abstract excerpts. Count corrected 2026-12-25)
 
 ## Project question
 Build a professional personal website that replaces a traditional resume. It should (1) show past products,

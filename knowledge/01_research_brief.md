@@ -81,7 +81,7 @@ actually interact with them? The answer sets the page architecture, content orde
   professionals, and on "work with me" pages converting collaborators. Treat that section's design as **Assumption** and measure
   it after launch (privacy-friendly analytics or simply track inbound e-mails per source link).
 
-## 6. Sources (all opened in this session unless noted)
+## 6. Sources (13 of 15 pages opened; S5 and S6 were not, see "Read level")
 | ID | Citation | Link | Tier | Read level |
 |---|---|---|---|---|
 | S1 | Krause, R. (2019-08-04). 5 Steps to Creating a UX-Design Portfolio. Nielsen Norman Group. | https://www.nngroup.com/articles/ux-design-portfolios/ | 1 (industry research) | Full text |
