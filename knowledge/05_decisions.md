@@ -72,3 +72,12 @@ Weights as in D1. Scores are **Assumption** (set by Claude).
 - Structure confirmed the same day: one Home page plus sub-pages, with empty frames until real photos arrive.
 - The peak was extended: the line of shards goes on to tile the word "evidence". Awaiting the user's review.
 - The first build stays in `private/` until the user approves publishing.
+
+## D8. Evidence, story and how much to open. Status: Requested by the user (2026-12-26); mechanism Proposed
+- Survey sizes are not used as headline numbers. The surveys were answered once, with no follow-up, and the site says so.
+- This changes D7: shards no longer stand for a count. They refer to the eggshell technique of Vietnamese lacquer (small pieces, one picture).
+- About is one chain. Each part ends with the limit that led to the next part.
+- Publications show the full official title, the venue and the publisher.
+- Interviewees and partner companies are never named. The site describes how the work was done.
+- Three levels of access per project (Proposed): open in full (published work), summary with the rest on request (team, company or personal analysis), not shown.
+- Projects still to be made appear as empty boxes on the private copy only. Nothing is invented to fill them.
