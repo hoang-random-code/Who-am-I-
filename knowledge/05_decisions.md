@@ -81,3 +81,9 @@ Weights as in D1. Scores are **Assumption** (set by Claude).
 - Interviewees and partner companies are never named. The site describes how the work was done.
 - Three levels of access per project (Proposed): open in full (published work), summary with the rest on request (team, company or personal analysis), not shown.
 - Projects still to be made appear as empty boxes on the private copy only. Nothing is invented to fill them.
+
+## D9. Finance evidence. Status: Requested by the user (2026-12-26)
+- Two finance projects (a team company valuation and a stock-return forecast) are taken off the site for now, because the user is less confident defending them.
+- One solo project replaces them: forecasting beta for Ho Chi Minh Stock Exchange companies with a Bayesian model. It stays a draft until the user has checked the wording.
+- The page says where the model fails and that an AI assistant wrote most of the code.
+- The website, LinkedIn and the resume use the same claims and the same dates.
